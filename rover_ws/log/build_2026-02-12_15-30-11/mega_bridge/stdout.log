@@ -1,0 +1,53 @@
+running egg_info
+creating ../../build/mega_bridge/mega_bridge.egg-info
+writing ../../build/mega_bridge/mega_bridge.egg-info/PKG-INFO
+writing dependency_links to ../../build/mega_bridge/mega_bridge.egg-info/dependency_links.txt
+writing entry points to ../../build/mega_bridge/mega_bridge.egg-info/entry_points.txt
+writing requirements to ../../build/mega_bridge/mega_bridge.egg-info/requires.txt
+writing top-level names to ../../build/mega_bridge/mega_bridge.egg-info/top_level.txt
+writing manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'
+reading manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'
+writing manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pnt/rover_ws/build/mega_bridge/build
+creating /home/pnt/rover_ws/build/mega_bridge/build/lib
+creating /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+copying mega_bridge/ai_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+copying mega_bridge/web_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+copying mega_bridge/__init__.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+copying mega_bridge/logger_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+copying mega_bridge/bridge_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+running install
+running install_lib
+creating /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/ai_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/web_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/__init__.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/logger_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/bridge_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/ai_node.py to ai_node.cpython-312.pyc
+byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/web_node.py to web_node.cpython-312.pyc
+byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/logger_node.py to logger_node.cpython-312.pyc
+byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/bridge_node.py to bridge_node.cpython-312.pyc
+running install_data
+creating /home/pnt/rover_ws/install/mega_bridge/share/ament_index
+creating /home/pnt/rover_ws/install/mega_bridge/share/ament_index/resource_index
+creating /home/pnt/rover_ws/install/mega_bridge/share/ament_index/resource_index/packages
+copying resource/mega_bridge -> /home/pnt/rover_ws/install/mega_bridge/share/ament_index/resource_index/packages
+copying package.xml -> /home/pnt/rover_ws/install/mega_bridge/share/mega_bridge
+creating /home/pnt/rover_ws/install/mega_bridge/share/mega_bridge/launch
+copying launch/rover_launch.py -> /home/pnt/rover_ws/install/mega_bridge/share/mega_bridge/launch
+creating /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/templates
+copying mega_bridge/templates/index.html -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/templates
+copying mega_bridge/fastvit_openvino.xml -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+copying mega_bridge/fastvit_openvino.bin -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+running install_egg_info
+Copying ../../build/mega_bridge/mega_bridge.egg-info to /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge-0.0.0-py3.12.egg-info
+running install_scripts
+Installing ai_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+Installing bridge_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+Installing logger_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+Installing web_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+writing list of installed files to '/home/pnt/rover_ws/build/mega_bridge/install.log'

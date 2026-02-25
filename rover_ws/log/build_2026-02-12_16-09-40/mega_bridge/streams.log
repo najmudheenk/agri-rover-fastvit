@@ -1,0 +1,27 @@
+[1.098s] Invoking command in '/home/pnt/rover_ws/src/mega_bridge': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pnt/rover_ws/build/mega_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mega_bridge build --build-base /home/pnt/rover_ws/build/mega_bridge/build install --record /home/pnt/rover_ws/build/mega_bridge/install.log --single-version-externally-managed install_data
+[1.432s] running egg_info
+[1.453s] writing ../../build/mega_bridge/mega_bridge.egg-info/PKG-INFO
+[1.454s] writing dependency_links to ../../build/mega_bridge/mega_bridge.egg-info/dependency_links.txt
+[1.455s] writing entry points to ../../build/mega_bridge/mega_bridge.egg-info/entry_points.txt
+[1.456s] writing requirements to ../../build/mega_bridge/mega_bridge.egg-info/requires.txt
+[1.457s] writing top-level names to ../../build/mega_bridge/mega_bridge.egg-info/top_level.txt
+[1.504s] reading manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'
+[1.506s] writing manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'
+[1.506s] running build
+[1.507s] running build_py
+[1.507s] copying mega_bridge/ai_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge
+[1.508s] running install
+[1.517s] running install_lib
+[1.539s] copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/ai_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge
+[1.540s] byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/ai_node.py to ai_node.cpython-312.pyc
+[1.541s] running install_data
+[1.542s] running install_egg_info
+[1.565s] removing '/home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge-0.0.0-py3.12.egg-info' (and everything under it)
+[1.565s] Copying ../../build/mega_bridge/mega_bridge.egg-info to /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge-0.0.0-py3.12.egg-info
+[1.567s] running install_scripts
+[1.728s] Installing ai_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+[1.728s] Installing bridge_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+[1.730s] Installing logger_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+[1.731s] Installing web_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge
+[1.733s] writing list of installed files to '/home/pnt/rover_ws/build/mega_bridge/install.log'
+[1.809s] Invoked command in '/home/pnt/rover_ws/src/mega_bridge' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pnt/rover_ws/build/mega_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mega_bridge build --build-base /home/pnt/rover_ws/build/mega_bridge/build install --record /home/pnt/rover_ws/build/mega_bridge/install.log --single-version-externally-managed install_data

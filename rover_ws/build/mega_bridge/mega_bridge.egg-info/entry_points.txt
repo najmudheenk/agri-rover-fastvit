@@ -1,0 +1,5 @@
+[console_scripts]
+ai_node = mega_bridge.ai_node:main
+bridge_node = mega_bridge.bridge_node:main
+logger_node = mega_bridge.logger_node:main
+web_node = mega_bridge.web_node:main

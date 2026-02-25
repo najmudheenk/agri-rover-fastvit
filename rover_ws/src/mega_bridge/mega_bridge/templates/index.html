@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rover Mission Control</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/nipplejs/0.9.0/nipplejs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #121212; color: white; text-align: center; margin: 0; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+        .card { background: #1e1e1e; padding: 20px; border-radius: 12px; min-width: 350px; box-shadow: 0 8px 20px rgba(0,0,0,0.6); border: 1px solid #333; }
+        #camera-feed { width: 100%; max-width: 640px; border-radius: 8px; border: 2px solid #4CAF50; background: #000; }
+        .btn { padding: 15px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; margin: 10px; width: 90%; font-size: 16px; transition: 0.3s; }
+        .btn-off { background: #ff5252; color: white; }
+        .btn-on { background: #4caf50; color: white; }
+        input[type=range] { width: 85%; margin: 20px; height: 10px; cursor: pointer; }
+        #detection-list { list-style: none; padding: 0; text-align: left; max-height: 150px; overflow-y: auto; background: #252525; border-radius: 5px; padding: 10px; border: 1px solid #444; }
+        .list-item { border-bottom: 1px solid #333; padding: 5px 0; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>🛰️ Agri-Rover v2.0 (3-Class FastViT)</h1>
+    
+    <div class="container">
+        <div class="card">
+            <h3>Vision Intelligence</h3>
+            <img id="camera-feed" src="/video_feed" />
+            <button id="aiToggle" class="btn btn-off">AI ENGINE: OFF</button>
+        </div>
+
+        <div class="card">
+            <h3>Manual Controls</h3>
+            <div id="joystick-zone" style="height: 200px; background: #252525; border-radius: 50%;"></div>
+            <p>Servo Position: <span id="angleVal">90</span>°</p>
+            <input type="range" id="servoSlider" min="0" max="180" value="90">
+            <button id="modeToggle" class="btn btn-off">MODE: MANUAL</button>
+        </div>
+
+        <div class="card">
+            <h3>Detection History</h3>
+            <ul id="detection-list">
+                <li class="list-item">Waiting for detections...</li>
+            </ul>
+            <div style="background: white; border-radius: 8px; padding: 10px; margin-top: 15px;">
+                <canvas id="diseaseChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const socket = io();
+        let aiActive = false;
+        let autoMode = false;
+
+        // 1. AI Toggle
+        const aiBtn = document.getElementById('aiToggle');
+        aiBtn.onclick = () => {
+            aiActive = !aiActive;
+            aiBtn.innerText = `AI ENGINE: ${aiActive ? 'ON' : 'OFF'}`;
+            aiBtn.className = `btn ${aiActive ? 'btn-on' : 'btn-off'}`;
+            socket.emit('toggle_ai', { active: aiActive });
+        };
+
+        // 2. Mode Toggle
+        const modeBtn = document.getElementById('modeToggle');
+        modeBtn.onclick = () => {
+            autoMode = !autoMode;
+            modeBtn.innerText = `MODE: ${autoMode ? 'AUTONOMOUS' : 'MANUAL'}`;
+            modeBtn.className = `btn ${autoMode ? 'btn-on' : 'btn-off'}`;
+            socket.emit('toggle_mode', { autonomous: autoMode });
+        };
+
+        // 3. Servo Slider
+        const slider = document.getElementById('servoSlider');
+        slider.oninput = function() {
+            document.getElementById('angleVal').innerText = this.value;
+            socket.emit('manual_servo', { angle: parseInt(this.value) });
+        };
+
+        // 4. Joystick
+        const manager = nipplejs.create({ 
+            zone: document.getElementById('joystick-zone'), 
+            mode: 'static', 
+            position: {left: '50%', top: '50%'}, 
+            color: '#4caf50' 
+        });
+        manager.on('move', (evt, data) => socket.emit('joystick_move', { x: data.vector.x, y: data.vector.y }));
+        manager.on('end', () => socket.emit('joystick_move', { x: 0, y: 0 }));
+
+        // 5. Detection List (Updates with new_detection event from Web Node)
+        const detectionList = document.getElementById('detection-list');
+        socket.on('new_detection', (data) => {
+            const item = document.createElement('li');
+            item.className = 'list-item';
+            const time = new Date().toLocaleTimeString();
+            const color = data.label === 'Healthy' ? '#4CAF50' : '#FF5252';
+            item.innerHTML = `<strong>[${time}]</strong> <span style="color:${color}">${data.label}</span>`;
+            
+            detectionList.insertBefore(item, detectionList.firstChild);
+            if (detectionList.children.length > 8) {
+                detectionList.removeChild(detectionList.lastChild);
+            }
+        });
+
+        // 6. Analytics Chart
+        const ctx = document.getElementById('diseaseChart').getContext('2d');
+        const chart = new Chart(ctx, { 
+            type: 'bar', 
+            data: { 
+                labels: [], 
+                datasets: [{ label: 'Cases', data: [], backgroundColor: '#4CAF50' }] 
+            } 
+        });
+        socket.on('update_charts', (stats) => {
+            chart.data.labels = Object.keys(stats);
+            chart.data.datasets[0].data = Object.values(stats);
+            chart.update();
+        });
+    </script>
+</body>
+</html>

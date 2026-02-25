@@ -1,0 +1,60 @@
+[0.000000] (-) TimerEvent: {}
+[0.000257] (mega_bridge) JobQueued: {'identifier': 'mega_bridge', 'dependencies': OrderedDict()}
+[0.001562] (mega_bridge) JobStarted: {'identifier': 'mega_bridge'}
+[0.099652] (-) TimerEvent: {}
+[0.199966] (-) TimerEvent: {}
+[0.300412] (-) TimerEvent: {}
+[0.402484] (-) TimerEvent: {}
+[0.503920] (-) TimerEvent: {}
+[0.604544] (-) TimerEvent: {}
+[0.707437] (-) TimerEvent: {}
+[0.807938] (-) TimerEvent: {}
+[0.908615] (-) TimerEvent: {}
+[1.009391] (-) TimerEvent: {}
+[1.110299] (-) TimerEvent: {}
+[1.210792] (-) TimerEvent: {}
+[1.311153] (-) TimerEvent: {}
+[1.411695] (-) TimerEvent: {}
+[1.512134] (-) TimerEvent: {}
+[1.612535] (-) TimerEvent: {}
+[1.712867] (-) TimerEvent: {}
+[1.813189] (-) TimerEvent: {}
+[1.913553] (-) TimerEvent: {}
+[1.986240] (mega_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/mega_bridge', 'build', '--build-base', '/home/pnt/rover_ws/build/mega_bridge/build', 'install', '--record', '/home/pnt/rover_ws/build/mega_bridge/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pnt/rover_ws/src/mega_bridge', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pnt', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'HOME': '/home/pnt', 'OLDPWD': '/home/pnt', 'DESKTOP_SESSION': 'ubuntu', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2201', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'pnt', '_': '/usr/bin/colcon', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'pnt', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/pnt/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pnt-desktop:@/tmp/.ICE-unix/2167,unix/pnt-desktop:/tmp/.ICE-unix/2167', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/de9eb81e_cbef_4f2d_8e99_a459ab8b51df', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.V6FJK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.107', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/pnt/rover_ws/build/mega_bridge', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'PYTHONPATH': '/home/pnt/rover_ws/build/mega_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages:'}, 'shell': False}
+[2.013684] (-) TimerEvent: {}
+[2.114023] (-) TimerEvent: {}
+[2.215408] (-) TimerEvent: {}
+[2.315764] (-) TimerEvent: {}
+[2.349583] (mega_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[2.368986] (mega_bridge) StdoutLine: {'line': b'writing ../../build/mega_bridge/mega_bridge.egg-info/PKG-INFO\n'}
+[2.370051] (mega_bridge) StdoutLine: {'line': b'writing dependency_links to ../../build/mega_bridge/mega_bridge.egg-info/dependency_links.txt\n'}
+[2.370856] (mega_bridge) StdoutLine: {'line': b'writing entry points to ../../build/mega_bridge/mega_bridge.egg-info/entry_points.txt\n'}
+[2.371382] (mega_bridge) StdoutLine: {'line': b'writing requirements to ../../build/mega_bridge/mega_bridge.egg-info/requires.txt\n'}
+[2.372007] (mega_bridge) StdoutLine: {'line': b'writing top-level names to ../../build/mega_bridge/mega_bridge.egg-info/top_level.txt\n'}
+[2.415848] (-) TimerEvent: {}
+[2.417552] (mega_bridge) StdoutLine: {'line': b"reading manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'\n"}
+[2.421094] (mega_bridge) StdoutLine: {'line': b"writing manifest file '../../build/mega_bridge/mega_bridge.egg-info/SOURCES.txt'\n"}
+[2.421468] (mega_bridge) StdoutLine: {'line': b'running build\n'}
+[2.421667] (mega_bridge) StdoutLine: {'line': b'running build_py\n'}
+[2.423135] (mega_bridge) StdoutLine: {'line': b'copying mega_bridge/ai_node.py -> /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge\n'}
+[2.423975] (mega_bridge) StdoutLine: {'line': b'running install\n'}
+[2.436582] (mega_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[2.456851] (mega_bridge) StdoutLine: {'line': b'copying /home/pnt/rover_ws/build/mega_bridge/build/lib/mega_bridge/ai_node.py -> /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge\n'}
+[2.458494] (mega_bridge) StdoutLine: {'line': b'byte-compiling /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge/ai_node.py to ai_node.cpython-312.pyc\n'}
+[2.460253] (mega_bridge) StdoutLine: {'line': b'running install_data\n'}
+[2.462567] (mega_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.485906] (mega_bridge) StdoutLine: {'line': b"removing '/home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.486345] (mega_bridge) StdoutLine: {'line': b'Copying ../../build/mega_bridge/mega_bridge.egg-info to /home/pnt/rover_ws/install/mega_bridge/lib/python3.12/site-packages/mega_bridge-0.0.0-py3.12.egg-info\n'}
+[2.488233] (mega_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[2.515931] (-) TimerEvent: {}
+[2.616279] (-) TimerEvent: {}
+[2.627782] (mega_bridge) StdoutLine: {'line': b'Installing ai_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge\n'}
+[2.628525] (mega_bridge) StdoutLine: {'line': b'Installing bridge_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge\n'}
+[2.629276] (mega_bridge) StdoutLine: {'line': b'Installing logger_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge\n'}
+[2.630014] (mega_bridge) StdoutLine: {'line': b'Installing web_node script to /home/pnt/rover_ws/install/mega_bridge/lib/mega_bridge\n'}
+[2.631099] (mega_bridge) StdoutLine: {'line': b"writing list of installed files to '/home/pnt/rover_ws/build/mega_bridge/install.log'\n"}
+[2.716487] (-) TimerEvent: {}
+[2.813511] (mega_bridge) CommandEnded: {'returncode': 0}
+[2.816577] (-) TimerEvent: {}
+[2.870930] (mega_bridge) JobEnded: {'identifier': 'mega_bridge', 'rc': 0}
+[2.872052] (-) EventReactorShutdown: {}
